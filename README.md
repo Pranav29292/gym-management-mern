@@ -205,14 +205,17 @@ Code0 was used as an AI-assisted development tool to support application develop
 **Independent Verification:** AI-generated suggestions were reviewed, understood and independently tested before implementation to ensure correct application behaviour.
 
 ## Screenshots
+- Login and registration
+  <img width="1600" height="812" alt="image" src="https://github.com/user-attachments/assets/9056b774-5a94-47c0-90e4-edb03c63bdea" />
+- Dashboard
+  <img width="1600" height="755" alt="image" src="https://github.com/user-attachments/assets/c4827a67-c776-49ae-baa4-c56f6ddb2d8b" />
+- Member management
+  <img width="1600" height="757" alt="image" src="https://github.com/user-attachments/assets/ad43993a-fce5-4be2-a2a7-55a3bd18abd2" />
+- Member details
+  <img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/440fba2b-fe89-4f4a-8c75-a4afc91a733f" />
+- Membership management
+  <img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/f874f7f3-25bc-4109-b1cc-5e1d41495628" />
 
-Add screenshots demonstrating the following application functionalities:
-
-- Login and registration.
-- Dashboard.
-- Member management.
-- Member details.
-- Membership management.
 
 ## Future Enhancements
 
